@@ -1,5 +1,7 @@
 # VoiceListener
 
+This repo is for the paper "VoiceListener: A Training-free and Universal Eavesdropping Attack on Built-in Speakers of Mobile Devices". doi: 10.1145/3580789.
+
 1. calcuulate_LSD
 
    1. Code for LSD calculation
